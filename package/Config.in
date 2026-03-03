@@ -2912,4 +2912,8 @@ menu "Text editors and viewers"
 	source "package/vim/Config.in"
 endmenu
 
+menu "User applications"
+	source "package/mqtt-client/Config.in"
+endmenu
+
 endmenu

@@ -1,0 +1,10 @@
+config BR2_PACKAGE_MQTT_CLIENT
+	bool "mqtt-client"
+	depends on BR2_PACKAGE_HOST_RUSTC_TARGET_ARCH_SUPPORTS
+	select BR2_PACKAGE_HOST_RUSTC
+	select BR2_PACKAGE_OPENSSL
+	help
+	  MQTT client for IoT devices (part of the Nexus platform).
+	  Connects to an EMQX broker via mTLS and publishes telemetry.
+
+	  https://github.com/pashinov/nexus
